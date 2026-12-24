@@ -1,0 +1,6 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { --gold:#B8963E; }
+body { font-family: Outfit, system-ui, sans-serif; background:#fff; color:#1c1b19; -webkit-font-smoothing:antialiased; }
+.font-display { font-family: "Cormorant Garamond", serif; }
+@media (prefers-reduced-motion: reduce){ *{animation:none!important;transition:none!important} }
+:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }

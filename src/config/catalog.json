@@ -1,0 +1,47 @@
+{
+ "vcruz": { "categories": [
+  {"name":"Serviços","services":[
+   {"name":"Corte","min":30,"price":35},
+   {"name":"Barba e corte","min":40,"price":55},
+   {"name":"Pezinho","min":5,"price":10},
+   {"name":"Relaxamento","min":15,"price":20},
+   {"name":"Sobrancelha","min":10,"price":15},
+   {"name":"Nevou","min":62,"price":120},
+   {"name":"Prótese capilar","min":70,"price":2400},
+   {"name":"Manutenção de prótese capilar","min":70,"price":100},
+   {"name":"Barba","min":20,"price":35},
+   {"name":"Botox com corte","min":60,"price":110},
+   {"name":"Selagem","min":59,"price":100},
+   {"name":"Progressiva","min":59,"price":120}]},
+  {"name":"Combos e pacotes","services":[
+   {"name":"Corte + relaxamento","min":30,"price":55,"combo":true,"note":"Duração inicial; editável no painel"},
+   {"name":"Corte + barba + sobrancelha + relaxamento","min":75,"price":80,"combo":true,"sum":true},
+   {"name":"Corte + sobrancelha","min":40,"price":45,"combo":true,"sum":true},
+   {"name":"Pacote","min":30,"price":100,"from":true,"combo":true,"note":"Duração inicial; editável no painel"}]}]},
+ "franciane": { "categories": [
+  {"name":"Cabelos","services":[
+   {"name":"Corte feminino","min":45,"price":60},
+   {"name":"Escova","min":45,"price":50},
+   {"name":"Hidratação","min":60,"price":70},
+   {"name":"Nutrição capilar","min":60,"price":80},
+   {"name":"Reconstrução capilar","min":75,"price":100},
+   {"name":"Matização","min":60,"price":80},
+   {"name":"Babyliss","min":40,"price":60},
+   {"name":"Finalização","min":30,"price":40}]},
+  {"name":"Maquiagem","services":[
+   {"name":"Make Natural Beauty","min":50,"price":85},
+   {"name":"Maquiagem social","min":60,"price":100},
+   {"name":"Maquiagem blindada","min":90,"price":150}]},
+  {"name":"Combos de fim de ano","services":[
+   {"name":"Hidratação + corte + finalização","min":135,"price":160,"combo":true,"sum":true},
+   {"name":"Matização + escova + finalização","min":135,"price":120,"combo":true,"sum":true},
+   {"name":"Escova + make Natural Beauty","min":95,"price":150,"combo":true,"sum":true},
+   {"name":"Escova + babyliss + make Natural Beauty","min":135,"price":185,"combo":true,"sum":true}]}]},
+ "clara": { "categories": [
+  {"name":"Maquiagem","services":[
+   {"name":"Maquiagem blindada","min":90,"price":150,"desc":"Alta resistência a suor, água e lágrimas. Indicada para casamentos, formaturas e festas. Inclui cílios postiços. Pode ser natural ou mais produzida."},
+   {"name":"Maquiagem social","min":60,"price":90,"desc":"Indicada para fotos, jantares, festas e eventos. Inclui cílios postiços. Permite glitter, delineado e esfumados. Não inclui pedrinhas. Cobertura leve, média ou alta."},
+   {"name":"Natural Beauty","min":50,"price":85,"desc":"Ideal para o dia a dia, jantares, reuniões e ensaios. Pele de cobertura leve e esfumado em um único tom neutro. Não inclui cílios postiços, brilhos, batons escuros ou sombras trabalhadas."}]},
+  {"name":"Cabelos","services":[
+   {"name":"Finalização de cabelo","min":60,"price":50,"from":true,"desc":"Finalização para complementar a produção."}]}]}
+}
